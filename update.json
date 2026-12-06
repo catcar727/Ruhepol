@@ -1,6 +1,6 @@
 {
-  "version": "2.43",
-  "apk": "apk/ruhewerk-2.43-release.apk",
-  "notes": "RuheWerk 2.43\n- Neu: Otto, dein RuheWerk-Begleiter – neues App-Symbol, neues Intro (läuft einmal nach dem Update), Begrüßung in den Einstellungen",
-  "size": 1340551
+  "version": "2.44",
+  "apk": "apk/ruhewerk-2.44-release.apk",
+  "notes": "RuheWerk 2.44\n- Neu: Text-Animationen für Mitteilungen – zwölf Effekte direkt am App-Namen (Konturen-Komet, Kometenschwarm, Konturen zeichnen, Glut-Kontur, Neon-Röhre, Lichtschein, Buchstabenwelle, Scan-Linie, Umlauf-Punkt, Silhouetten-Punkt, Silhouetten-Linie, Unterstrich-Pendel)",
+  "size": 1348743
 }

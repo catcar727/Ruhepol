@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.43",
-  "versionCode": 62,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.43-release.apk",
-  "size": 1340551,
-  "sha256": "05ca045d3e15b1ff2bc3dcbab878befb6ebf99f30ee3dd7dd19a2fcbeea2e4f6",
-  "date": "2026-11-28T08:56:53Z",
-  "notes": "RuheWerk 2.43\n- Neu: Otto, dein RuheWerk-Begleiter – neues App-Symbol, neues Intro (läuft einmal nach dem Update), Begrüßung in den Einstellungen"
+  "version": "2.44",
+  "versionCode": 63,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.44-release.apk",
+  "size": 1348743,
+  "sha256": "1d5d89ac0e5ce78170dfcbd3caed1cd526a2b844048e23f705f10c2bb54d8c94",
+  "date": "2026-12-06T18:43:07Z",
+  "notes": "RuheWerk 2.44\n- Neu: Text-Animationen für Mitteilungen – zwölf Effekte direkt am App-Namen (Konturen-Komet, Kometenschwarm, Konturen zeichnen, Glut-Kontur, Neon-Röhre, Lichtschein, Buchstabenwelle, Scan-Linie, Umlauf-Punkt, Silhouetten-Punkt, Silhouetten-Linie, Unterstrich-Pendel)"
 }
