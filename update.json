@@ -1,6 +1,6 @@
 {
-  "version": "2.44",
-  "apk": "apk/ruhewerk-2.44-release.apk",
-  "notes": "RuheWerk 2.44\n- Neu: Text-Animationen für Mitteilungen – zwölf Effekte direkt am App-Namen (Konturen-Komet, Kometenschwarm, Konturen zeichnen, Glut-Kontur, Neon-Röhre, Lichtschein, Buchstabenwelle, Scan-Linie, Umlauf-Punkt, Silhouetten-Punkt, Silhouetten-Linie, Unterstrich-Pendel)",
+  "version": "2.45",
+  "apk": "apk/ruhewerk-2.45-release.apk",
+  "notes": "RuheWerk 2.45\n- Uhrenstil „In Worten“: lange Uhrzeiten werden nicht mehr abgeschnitten (Schrift passt sich an, „Uhr“ ggf. in Zeile 2)",
   "size": 1348743
 }
