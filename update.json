@@ -1,6 +1,6 @@
 {
-  "version": "2.45",
-  "apk": "apk/ruhewerk-2.45-release.apk",
-  "notes": "RuheWerk 2.45\n- Uhrenstil „In Worten“: lange Uhrzeiten werden nicht mehr abgeschnitten (Schrift passt sich an, „Uhr“ ggf. in Zeile 2)",
-  "size": 1348743
+  "version": "2.46",
+  "apk": "apk/ruhewerk-2.46-release.apk",
+  "notes": "RuheWerk 2.46\n- Neu: Dashboard – Apps als Symbole nach Kategorien, nach links ziehen; 10 Ansichten zum Ausprobieren (oben rechts „Ansicht“)",
+  "size": 1357083
 }
