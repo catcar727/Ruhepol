@@ -1,6 +1,6 @@
 {
-  "version": "2.49",
-  "apk": "apk/ruhewerk-2.49-release.apk",
-  "notes": "RuheWerk 2.49\n- Otto schlägt keine Apps vor, die schon im Schnellzugriff stehen",
+  "version": "2.50",
+  "apk": "apk/ruhewerk-2.50-release.apk",
+  "notes": "RuheWerk 2.50\n- Otto zeigt immer volle Reihen mit vier Apps",
   "size": 1365275
 }

@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.49",
-  "versionCode": 68,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.49-release.apk",
+  "version": "2.50",
+  "versionCode": 69,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.50-release.apk",
   "size": 1365275,
-  "sha256": "5b46394951a8c26e9749959898932ec0210bbc8ea9608c0cffb20b3e9bb86d36",
-  "date": "2026-12-08T07:34:10Z",
-  "notes": "RuheWerk 2.49\n- Otto schlägt keine Apps vor, die schon im Schnellzugriff stehen"
+  "sha256": "35f93423c54b96a0c7b3e654f2135f32eb197e6c4eff2d268115680a1c2ceca0",
+  "date": "2026-12-08T16:55:34Z",
+  "notes": "RuheWerk 2.50\n- Otto zeigt immer volle Reihen mit vier Apps"
 }
