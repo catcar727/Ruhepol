@@ -1,6 +1,6 @@
 {
-  "version": "2.51",
-  "apk": "apk/ruhewerk-2.51-release.apk",
-  "notes": "RuheWerk 2.51\n- Dashboard: Kategorien klappen ohne Aufblitzen auf, Symbole vorab geladen",
+  "version": "2.52",
+  "apk": "apk/ruhewerk-2.52-release.apk",
+  "notes": "RuheWerk 2.52\n- Korrektur: Kategorienamen im Dashboard wieder lesbar (Symbolleisten in fester Größe)",
   "size": 1365275
 }
