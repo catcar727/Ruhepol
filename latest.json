@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.48",
-  "versionCode": 67,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.48-release.apk",
+  "version": "2.49",
+  "versionCode": 68,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.49-release.apk",
   "size": 1365275,
-  "sha256": "88e91e21f78d454c9b28c0eb0e5e116bef85edcad4d75b0317b50008ada21794",
-  "date": "2026-12-08T07:29:48Z",
-  "notes": "RuheWerk 2.48\n- Dashboard: Schnellzugriff ganz oben (angeheftete + meistgenutzte Apps)\n- Mitteilungen im Dashboard: Zahl am Symbol, „N neu“ an Kategorien"
+  "sha256": "5b46394951a8c26e9749959898932ec0210bbc8ea9608c0cffb20b3e9bb86d36",
+  "date": "2026-12-08T07:34:10Z",
+  "notes": "RuheWerk 2.49\n- Otto schlägt keine Apps vor, die schon im Schnellzugriff stehen"
 }
