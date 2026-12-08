@@ -1,6 +1,6 @@
 {
-  "version": "2.47",
-  "apk": "apk/ruhewerk-2.47-release.apk",
-  "notes": "RuheWerk 2.47\n- Dashboard als Startbildschirm: Ansicht → „Diese Ansicht als Startbildschirm verwenden“; Ansicht und Scroll-Position bleiben erhalten",
-  "size": 1361179
+  "version": "2.48",
+  "apk": "apk/ruhewerk-2.48-release.apk",
+  "notes": "RuheWerk 2.48\n- Dashboard: Schnellzugriff ganz oben (angeheftete + meistgenutzte Apps)\n- Mitteilungen im Dashboard: Zahl am Symbol, „N neu“ an Kategorien",
+  "size": 1365275
 }

@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.47",
-  "versionCode": 66,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.47-release.apk",
-  "size": 1361179,
-  "sha256": "c540f5dd97bec9b6eecad677b585a8eebc64ad417419d9c0b5ef313caa067bae",
-  "date": "2026-12-08T07:21:40Z",
-  "notes": "RuheWerk 2.47\n- Dashboard als Startbildschirm: Ansicht → „Diese Ansicht als Startbildschirm verwenden“; Ansicht und Scroll-Position bleiben erhalten"
+  "version": "2.48",
+  "versionCode": 67,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.48-release.apk",
+  "size": 1365275,
+  "sha256": "88e91e21f78d454c9b28c0eb0e5e116bef85edcad4d75b0317b50008ada21794",
+  "date": "2026-12-08T07:29:48Z",
+  "notes": "RuheWerk 2.48\n- Dashboard: Schnellzugriff ganz oben (angeheftete + meistgenutzte Apps)\n- Mitteilungen im Dashboard: Zahl am Symbol, „N neu“ an Kategorien"
 }
