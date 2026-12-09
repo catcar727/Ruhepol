@@ -1,6 +1,6 @@
 {
-  "version": "2.52",
-  "apk": "apk/ruhewerk-2.52-release.apk",
-  "notes": "RuheWerk 2.52\n- Korrektur: Kategorienamen im Dashboard wieder lesbar (Symbolleisten in fester Größe)",
+  "version": "2.53",
+  "apk": "apk/ruhewerk-2.53-release.apk",
+  "notes": "RuheWerk 2.53\n- Apps mit Mitteilungen stehen in ihrer Kategorie zuerst (Liste und Dashboard), abschaltbar",
   "size": 1365275
 }

@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.52",
-  "versionCode": 71,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.52-release.apk",
+  "version": "2.53",
+  "versionCode": 72,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.53-release.apk",
   "size": 1365275,
-  "sha256": "ec2cd3bb254b2db32f9e0e3845fadbbf9b625a81b10ad9611b9f653db380a08e",
-  "date": "2026-12-08T17:17:08Z",
-  "notes": "RuheWerk 2.52\n- Korrektur: Kategorienamen im Dashboard wieder lesbar (Symbolleisten in fester Größe)"
+  "sha256": "62702d84ff210802faccda0f779b2dd30be5c7b5ee83b71e6536cfd630a2410b",
+  "date": "2026-12-09T06:36:18Z",
+  "notes": "RuheWerk 2.53\n- Apps mit Mitteilungen stehen in ihrer Kategorie zuerst (Liste und Dashboard), abschaltbar"
 }
