@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.54",
-  "versionCode": 73,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.54-release.apk",
-  "size": 1348891,
-  "sha256": "ac74fc1fc1526cdbddc1696b4cf938be1109fde554edc96b16210f7132fadb2d",
-  "date": "2026-12-15T03:41:35Z",
-  "notes": "RuheWerk 2.54\n- Dashboard-Ansichten entfernt, wieder die ruhige Standardliste"
+  "version": "2.55",
+  "versionCode": 74,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.55-release.apk",
+  "size": 1352987,
+  "sha256": "dee3a7140b831aa88a3ce4077b228dec9cb732d96b8e94d756c9f234dec56338",
+  "date": "2026-12-15T07:23:10Z",
+  "notes": "Neuer Listenstil Farbstrich: farbiger Strich statt Kategorie-Überschrift"
 }
