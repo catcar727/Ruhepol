@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.56",
-  "versionCode": 75,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.56-release.apk",
+  "version": "2.57",
+  "versionCode": 76,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.57-release.apk",
   "size": 1320219,
-  "sha256": "2cdca9c8e16dda119934ccadb50eb2f3e6d9dc37b91da94f54b476de07b86e57",
-  "date": "2026-12-16T03:27:47Z",
-  "notes": "Uhrenstile aufgeräumt: Ring, Dark Glow und neu PunktWerk"
+  "sha256": "0514087f75900c023c3d30406160f8a671d130afd8aec3cd57801b2aec478d96",
+  "date": "2026-12-16T03:34:58Z",
+  "notes": "PunktWerk: 120 Punkte im Ring, Sekunden fließend"
 }
