@@ -1,6 +1,6 @@
 {
-  "version": "2.57",
-  "apk": "apk/ruhewerk-2.57-release.apk",
-  "notes": "PunktWerk: 120 Punkte im Ring, Sekunden fließend",
-  "size": 1320219
+  "version": "2.58",
+  "apk": "apk/ruhewerk-2.58-release.apk",
+  "notes": "PunktWerk: Akkuanzeige in Ampelfarben",
+  "size": 1324315
 }

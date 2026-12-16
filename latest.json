@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.57",
-  "versionCode": 76,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.57-release.apk",
-  "size": 1320219,
-  "sha256": "0514087f75900c023c3d30406160f8a671d130afd8aec3cd57801b2aec478d96",
-  "date": "2026-12-16T03:34:58Z",
-  "notes": "PunktWerk: 120 Punkte im Ring, Sekunden fließend"
+  "version": "2.58",
+  "versionCode": 77,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.58-release.apk",
+  "size": 1324315,
+  "sha256": "a6ef329a4be2b1ccaafe94485b5537e15a3573fbb124f524a77d101bd6c1e3c5",
+  "date": "2026-12-16T12:20:44Z",
+  "notes": "PunktWerk: Akkuanzeige in Ampelfarben"
 }
