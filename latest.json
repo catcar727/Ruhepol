@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.58",
-  "versionCode": 77,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.58-release.apk",
+  "version": "2.59",
+  "versionCode": 78,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.59-release.apk",
   "size": 1324315,
-  "sha256": "a6ef329a4be2b1ccaafe94485b5537e15a3573fbb124f524a77d101bd6c1e3c5",
-  "date": "2026-12-16T12:20:44Z",
-  "notes": "PunktWerk: Akkuanzeige in Ampelfarben"
+  "sha256": "439f3209b63109f4840cdcded1385483bc159274570103516070807e9126c49c",
+  "date": "2026-12-16T15:56:21Z",
+  "notes": "PunktWerk: Puls statt Termin, Schritte unter dem Akku (Health Connect)"
 }
