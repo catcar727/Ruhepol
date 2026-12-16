@@ -1,6 +1,6 @@
 {
-  "version": "2.55",
-  "apk": "apk/ruhewerk-2.55-release.apk",
-  "notes": "Neuer Listenstil Farbstrich: farbiger Strich statt Kategorie-Überschrift",
-  "size": 1352987
+  "version": "2.56",
+  "apk": "apk/ruhewerk-2.56-release.apk",
+  "notes": "Uhrenstile aufgeräumt: Ring, Dark Glow und neu PunktWerk",
+  "size": 1320219
 }

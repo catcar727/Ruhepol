@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.55",
-  "versionCode": 74,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.55-release.apk",
-  "size": 1352987,
-  "sha256": "dee3a7140b831aa88a3ce4077b228dec9cb732d96b8e94d756c9f234dec56338",
-  "date": "2026-12-15T07:23:10Z",
-  "notes": "Neuer Listenstil Farbstrich: farbiger Strich statt Kategorie-Überschrift"
+  "version": "2.56",
+  "versionCode": 75,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.56-release.apk",
+  "size": 1320219,
+  "sha256": "2cdca9c8e16dda119934ccadb50eb2f3e6d9dc37b91da94f54b476de07b86e57",
+  "date": "2026-12-16T03:27:47Z",
+  "notes": "Uhrenstile aufgeräumt: Ring, Dark Glow und neu PunktWerk"
 }
