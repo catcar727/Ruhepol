@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.59",
-  "versionCode": 78,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.59-release.apk",
+  "version": "2.60",
+  "versionCode": 79,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.60-release.apk",
   "size": 1324315,
-  "sha256": "439f3209b63109f4840cdcded1385483bc159274570103516070807e9126c49c",
-  "date": "2026-12-16T15:56:21Z",
-  "notes": "PunktWerk: Puls statt Termin, Schritte unter dem Akku (Health Connect)"
+  "sha256": "8692a1c915ba19ca9e26215dfe5ee3a4f33e0e2d1c7b155bc777d3ee637c7435",
+  "date": "2026-12-16T16:36:51Z",
+  "notes": "Mitteilungsanzahl hinter Kategorien nur noch einmal"
 }

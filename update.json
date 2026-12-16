@@ -1,6 +1,6 @@
 {
-  "version": "2.59",
-  "apk": "apk/ruhewerk-2.59-release.apk",
-  "notes": "PunktWerk: Puls statt Termin, Schritte unter dem Akku (Health Connect)",
+  "version": "2.60",
+  "apk": "apk/ruhewerk-2.60-release.apk",
+  "notes": "Mitteilungsanzahl hinter Kategorien nur noch einmal",
   "size": 1324315
 }
