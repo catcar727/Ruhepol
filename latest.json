@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.62",
-  "versionCode": 81,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.62-release.apk",
+  "version": "2.63",
+  "versionCode": 82,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.63-release.apk",
   "size": 1332507,
-  "sha256": "72639a390d112f526d44cd68e957408bad906ef9ca3a1ed01d46b0162a1c9394",
-  "date": "2026-12-21T14:08:45Z",
-  "notes": "Neuer Uhrenstil Systemstatus"
+  "sha256": "41e06e5174d6f6c36c604015f5449107d368b57b5326e4facec8473523b09454",
+  "date": "2026-12-21T14:45:22Z",
+  "notes": "Brücke: Puls und Schritte"
 }
