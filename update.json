@@ -1,6 +1,6 @@
 {
-  "version": "2.60",
-  "apk": "apk/ruhewerk-2.60-release.apk",
-  "notes": "Mitteilungsanzahl hinter Kategorien nur noch einmal",
-  "size": 1324315
+  "version": "2.61",
+  "apk": "apk/ruhewerk-2.61-release.apk",
+  "notes": "Neuer Uhrenstil Brücke (Raumschiff-Cockpit)",
+  "size": 1328411
 }
