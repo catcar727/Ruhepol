@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.64",
-  "versionCode": 83,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.64-release.apk",
-  "size": 1439636,
-  "sha256": "ddf3417649d4aa7123d491bdf1260700950eb968f3642517fa27657cb02651b5",
-  "date": "2026-12-22T00:05:58Z",
-  "notes": "Sechs neue Uhrenstile: Chronograph, Werk, Horizont, Polarlicht, Seide, Duo"
+  "version": "2.65",
+  "versionCode": 84,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.65-release.apk",
+  "size": 1476702,
+  "sha256": "4043c769d413e303e49bb0c55f63c06516cd85fe74f63a4e089e5e07615b9a42",
+  "date": "2026-12-22T01:44:40Z",
+  "notes": "Vier neue digitale Uhrenstile mit Bewegung: Tacho, Anzeigetafel, Schnitt und Raster."
 }
