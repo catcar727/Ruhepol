@@ -1,6 +1,6 @@
 {
-  "version": "2.65",
-  "apk": "apk/ruhewerk-2.65-release.apk",
-  "notes": "Vier neue digitale Uhrenstile mit Bewegung: Tacho, Anzeigetafel, Schnitt und Raster.",
-  "size": 1476702
+  "version": "2.66",
+  "apk": "apk/ruhewerk-2.66-release.apk",
+  "notes": "Widgets in Kategorien: ein Widget je Kategorie, unter den Apps, wenn aufgeklappt; Schalter unter Einstellungen → Startbildschirm (Standard aus)",
+  "size": 1480798
 }

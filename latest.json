@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.65",
-  "versionCode": 84,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.65-release.apk",
-  "size": 1476702,
-  "sha256": "4043c769d413e303e49bb0c55f63c06516cd85fe74f63a4e089e5e07615b9a42",
-  "date": "2026-12-22T01:44:40Z",
-  "notes": "Vier neue digitale Uhrenstile mit Bewegung: Tacho, Anzeigetafel, Schnitt und Raster."
+  "version": "2.66",
+  "versionCode": 85,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.66-release.apk",
+  "size": 1480798,
+  "sha256": "e8e7c727ab5cd576f0aca55e87393b8ce26d03035d10137c6757585a8714583b",
+  "date": "2026-12-22T05:01:52Z",
+  "notes": "Widgets in Kategorien: ein Widget je Kategorie, unter den Apps, wenn aufgeklappt; Schalter unter Einstellungen → Startbildschirm (Standard aus)"
 }
