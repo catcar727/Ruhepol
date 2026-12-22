@@ -1,6 +1,6 @@
 {
-  "version": "2.66",
-  "apk": "apk/ruhewerk-2.66-release.apk",
-  "notes": "Widgets in Kategorien: ein Widget je Kategorie, unter den Apps, wenn aufgeklappt; Schalter unter Einstellungen → Startbildschirm (Standard aus)",
+  "version": "2.66.1",
+  "apk": "apk/ruhewerk-2.66.1-release.apk",
+  "notes": "Menü der freien Fläche: Widgets in Kategorien an/aus",
   "size": 1480798
 }
