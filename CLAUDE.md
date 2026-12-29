@@ -14,9 +14,9 @@ Stand beim Umzug: 2.67 (100088).
 1. Version und Versionscode erhöhen (höher als der letzte im internen Test) und Neuigkeiten in der App ergänzen.
 2. Signiertes AAB bauen. Der Quellcode liegt nicht in diesem Repo, sondern als `ruhewerk-2.67-quellcode.zip` im App-Ordner auf Z:. Bauen mit `scripts/build.sh` daraus. Der Play-Versionscode muss über 100088 liegen.
 3. Chris fragen, ob die Version veröffentlicht werden soll.
-4. Nach dem Ja im privaten Repo `catcar727/LeichtWerk`: AAB nach `play/aab/` legen (altes AAB dieser App löschen), `play/freigaben/ruhewerk.json` anpassen (`versionCode`, `name`, `notes`, `quelle`, `sha256`) und auf `main` bringen. Der Workflow `play-hochladen.yml` lädt dann in den internen Test hoch.
+4. Nach dem Ja im privaten Repo `catcar727/Play-Upload`: AAB nach `aab/` legen (altes AAB dieser App löschen), `freigaben/ruhewerk.json` anpassen (`versionCode`, `name`, `notes`, `datei`, `sha256`) und auf `main` bringen. Der Workflow `hochladen.yml` lädt dann in den internen Test hoch.
 5. Ergebnis des Workflows prüfen, erst dann als veröffentlicht melden. Das AAB zusätzlich in den App-Ordner `Z:\Chris\Android Apps\Ruhepol` legen.
 
-Kein Schreibzugriff auf LeichtWerk? Dann Chris das signierte AAB mit Versionshinweisen geben und bitten, es im Claude-Projekt „Umzug Apps in PlayStore“ abzugeben. Dort wird es hochgeladen. Nicht auf GitHub-Updates ausweichen.
+Kein Schreibzugriff auf Play-Upload? Dann Chris das signierte AAB mit Versionshinweisen geben und bitten, es im Claude-Projekt „Umzug Apps in PlayStore“ abzugeben. Dort wird es hochgeladen. Nicht auf GitHub-Updates ausweichen.
 
 Schlüssel und Passwörter nie in ein Repo legen und nie in Texte schreiben. Sie liegen im App-Ordner auf Z:.
