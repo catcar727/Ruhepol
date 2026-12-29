@@ -1,11 +1,11 @@
 {
   "app": "RuheWerk",
   "package": "de.hitzler.ruhepol",
-  "version": "2.66.2",
-  "versionCode": 87,
-  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.66.2-release.apk",
-  "size": 1480798,
-  "sha256": "5513327c68fd8f7ec86b8e8ab3b6d9d56bd4c8eafc116820527fa97f242c736b",
-  "date": "2026-12-23T18:26:33Z",
-  "notes": "Widgets in Kategorien: lange auf ein Widget drücken → Entfernen"
+  "version": "2.67",
+  "versionCode": 88,
+  "url": "https://raw.githubusercontent.com/catcar727/Ruhepol/main/apk/ruhewerk-2.67-release.apk",
+  "size": 1480843,
+  "sha256": "b5aac350f77926d6b35397e4243e5047c652ac76636c4b100a21326d102ea339",
+  "date": "2026-12-29T12:00:00Z",
+  "notes": "RuheWerk zieht zu Google Play um. Diese Version sagt dir, was zu tun ist. Deine Einstellungen bleiben erhalten."
 }

@@ -1,6 +1,6 @@
 {
-  "version": "2.66.2",
-  "apk": "apk/ruhewerk-2.66.2-release.apk",
-  "notes": "Widgets in Kategorien: lange auf ein Widget drücken → Entfernen",
-  "size": 1480798
+  "version": "2.67",
+  "apk": "apk/ruhewerk-2.67-release.apk",
+  "notes": "RuheWerk zieht zu Google Play um. Diese Version sagt dir, was zu tun ist. Deine Einstellungen bleiben erhalten.",
+  "size": 1480843
 }
